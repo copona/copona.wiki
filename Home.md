@@ -3,4 +3,6 @@ Welcome to the copona wiki!
 # Plans
 # Road tour
 # TODO
-* [[Installation]]
+* Documentation
+* [[Improved installation]]
+* Language administration, strings output
