@@ -5,4 +5,5 @@ Welcome to the copona wiki!
 # TODO
 * Documentation
 * [[Improved installation]]
+* [[SEO improvements]]
 * Language administration, strings output
