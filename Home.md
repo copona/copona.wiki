@@ -7,4 +7,4 @@ Welcome to the copona wiki!
 * [[Improved installation]]
 * [[SEO improvements]]
 * Language administration, strings output
-* Admin inprovements
+* [[Admin inprovements]]
