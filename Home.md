@@ -16,3 +16,6 @@ Welcome to the copona wiki!
  * [[Cache engine improvements]]
 * Security
  * [[.htaccess file]]
+
+# Debugging
+ * use of `pr()` and `prd()` functions.
