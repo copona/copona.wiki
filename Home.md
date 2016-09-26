@@ -5,11 +5,10 @@ Welcome to the copona wiki!
 * Gitignore
  * to ignore file or folder for now, just add "-gitignore" as part of file or folder name
 
-# Plans
-# Road tour
-# TODO
+# Roudtour, Plans, TODO
 * Documentation
 * [[Improved installation]]
+* [[Plugins engine]]
 * [[SEO improvements]]
 * Language administration, strings output
 * [[Admin improvements]]
