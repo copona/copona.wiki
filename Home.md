@@ -1,5 +1,9 @@
 Welcome to the copona wiki!
 
+# Dec Codex
+* Code formatting
+* Gitignore
+ * to ignore file or folder for now, just add "-gitignore" as part of file or folder name
 # Plans
 # Road tour
 # TODO
@@ -8,3 +12,5 @@ Welcome to the copona wiki!
 * [[SEO improvements]]
 * Language administration, strings output
 * [[Admin improvements]]
+* [[Performance improvements]]
+ * [[Cache engine improvements]]
