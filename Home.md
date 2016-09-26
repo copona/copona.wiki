@@ -14,3 +14,5 @@ Welcome to the copona wiki!
 * [[Admin improvements]]
 * [[Performance improvements]]
  * [[Cache engine improvements]]
+* Security
+ * [[.htaccess file]]
