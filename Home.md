@@ -1,6 +1,6 @@
 Welcome to the copona wiki!
 
-# Dec Codex
+# Dev Codex
 * Code formatting
 * Gitignore
  * to ignore file or folder for now, just add "-gitignore" as part of file or folder name
