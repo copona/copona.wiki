@@ -13,6 +13,7 @@ Welcome to the copona wiki!
 * Language administration, strings output
 * [[Admin improvements]]
 * [[Performance improvements]]
+ * [[Products "count" for categories in frontend]]
  * [[Cache engine improvements]]
 * Security
  * [[.htaccess file]]
