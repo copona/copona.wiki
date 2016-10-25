@@ -17,6 +17,7 @@ Welcome to the copona wiki!
  * [[Cache engine improvements]]
 * Security
  * [[.htaccess file]]
+ * [[Session timeout, settings, gc_maxlifetime]]
 
 # Debugging
  * use of `pr()` and `prd()` functions.
