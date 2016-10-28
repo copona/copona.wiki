@@ -20,4 +20,5 @@ Welcome to the copona wiki!
  * [[Session timeout, settings, gc_maxlifetime]]
 
 # Debugging
- * use of `pr()` and `prd()` functions.
+ * Add `define('DEBUG', true)` in config.php, or limit it for IP.
+ * then use of `pr()` and `prd()` functions.
