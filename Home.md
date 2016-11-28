@@ -11,6 +11,7 @@ Welcome to the copona wiki!
 * [[Plugins engine]]
 * [[SEO improvements]]
 * Language administration, strings output
+ * Implement translations as `_()` and `__()` functions
 * [[Admin improvements]]
 * [[Performance improvements]]
  * [[Products "count" for categories in frontend]]
