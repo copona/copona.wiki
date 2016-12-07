@@ -5,3 +5,13 @@ At this moment, this is done by adding `upgrade` model and method into Admin `hg
 
 Just add SQL changes with DB checks into:
 `admin/model/catalog/upgrade.php`
+
+E.g.:
+
+~~~php
+$db_check = $this->db->query("SHOW COLUMNS FROM " . DB_PREFIX . "banner_image LIKE 'sort_order'");
+  if (!$db_check->num_rows) {
+    $this->db->query("ALTER TABLE `" . DB_PREFIX . "banner_image` ADD  
+`sort_order` int(3) NOT NULL DEFAULT '0' AFTER `image`;");
+}
+~~~
