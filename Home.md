@@ -5,6 +5,9 @@ Welcome to the copona wiki!
 * Gitignore
  * to ignore file or folder for now, just add "-gitignore" as part of file or folder name
 
+# [[SQL changes during development (dirty hack)]]
+
+
 # Roadtour, Plans, TODO
 * Documentation
 * [[Improved installation]]
