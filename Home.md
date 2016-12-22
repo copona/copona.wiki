@@ -2,6 +2,9 @@ Welcome to the copona wiki!
 
 # Dev Codex
 * Code formatting
+* IDE settings
+ * we use Netbeans 8.1 IDE with auto code formatting. Please, write an email to info@copona.org for a settings
+
 * Gitignore
  * to ignore file or folder for now, just add "-gitignore" as part of file or folder name
 
