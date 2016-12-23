@@ -13,6 +13,7 @@ Welcome to the copona wiki!
 
 # Roadtour, Plans, TODO
 * Documentation
+* [[Migration from Opencart]]
 * [[Improved installation]]
 * [[Plugins engine]]
 * [[SEO improvements]]
