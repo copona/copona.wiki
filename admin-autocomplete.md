@@ -1,0 +1,1 @@
+| 'keepDropdown': true | Will not hide dropdown on click
