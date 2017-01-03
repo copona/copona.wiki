@@ -107,3 +107,9 @@ index.pgp
 ```
 
 I know this is a drastic modification and @arnisjuraga will be scared of it. But I've done a lot of this in my projects and I know it's possible, just want to let me help. Let's build a new ecommerce platform, let Opencart and Arastta outdated against our platform. And make tutorials to further facilitate the migration of extensions and themes. So, shall we go?
+
+@prhost
+
+https://github.com/hassankhan/config
+https://github.com/nikic/FastRoute
+https://github.com/Respect/Validation
