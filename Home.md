@@ -1,6 +1,7 @@
 Welcome to the copona wiki!
 
 # [[Improvements over Opencart]]
+# [[New Opencart (brainstorm)]]
 # Dev Codex
 * Code formatting
 * IDE settings
