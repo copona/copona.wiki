@@ -24,7 +24,7 @@ class MyNewMigration extends AbstractMigration
     /**
      * Migrate Up.
      */
-    public function up()
+    public function change()
     {
         $users = $this->table('users');
         $users->addColumn('username', 'string', array('limit' => 20))
@@ -37,14 +37,6 @@ class MyNewMigration extends AbstractMigration
               ->addColumn('updated', 'datetime', array('null' => true))
               ->addIndex(array('username', 'email'), array('unique' => true))
               ->save();
-    }
-
-    /**
-     * Migrate Down.
-     */
-    public function down()
-    {
-
     }
 }
 ```
