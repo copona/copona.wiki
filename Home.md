@@ -1,6 +1,7 @@
 Welcome to the copona wiki!
 
 # [[Improvements over Opencart]]
+# [[Security fixes]]
 # [[New Opencart (brainstorm)]]
 # [[Documentation (notes)]]
 # Dev Codex
