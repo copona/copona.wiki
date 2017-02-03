@@ -47,4 +47,34 @@ class MyNewMigration extends AbstractMigration
 php vendor/bin/phinx migrate
 ```
 
+Example result:
+
+~~~bash
+[copona]$ env PATH="/usr/local/php569/bin:$PATH" php vendor/bin/phinx migrate
+Phinx by Rob Morgan - https://phinx.org. 0.6.6
+
+using config file ./phinx.php
+using config parser php
+using migration path /public_html/migrations
+warning no environment specified, defaulting to: default
+using adapter mysql
+using database copona_db
+using table prefix oc_
+
+ == 20170201230314 AddTopToInformationTable: migrating
+ == 20170201230314 AddTopToInformationTable: migrated 0.0340s
+
+ == 20170201231023 CreateTableImagesForInformationPages: migrating
+ == 20170201231023 CreateTableImagesForInformationPages: migrated 0.0126s
+
+ == 20170201231928 AddColumnImageInInformation: migrating
+ == 20170201231928 AddColumnImageInInformation: migrated 0.0169s
+
+All Done. Took 0.1623s
+~~~
+
+> P.S. `env PATH="/usr/local/php569/bin:$PATH" php`
+it's just for a special servers, when you have e.g. multiple php versions.
+Anyone else should use just `php vendor/bin/phinx migrate`
+
 **You can learn more from the official Phinx documentation on the link http://docs.phinx.org/en/latest/**
