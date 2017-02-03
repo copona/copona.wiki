@@ -1,0 +1,1 @@
+#46 - account edit CSRF vulnerability (fixed)
