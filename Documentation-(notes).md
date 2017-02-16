@@ -6,5 +6,5 @@
 ## $this->config->get( $var )
 
 * `theme_name` -> `default` | `current theme folder name`
-* `theme_uri` -> DIR_TEMPLATE . $this->config->get('theme_name')
+* `theme_uri` -> `DIR_TEMPLATE . $this->config->get('theme_name')`
 
