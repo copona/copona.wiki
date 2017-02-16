@@ -3,7 +3,7 @@
 * Get current `catalog` language:
  * `$this->session->data['language']` - returns catalog language code ("en", "fr")
 
-## $this->config->get( $var _string_ )
+## $this->config->get( _string_ $var  )
 
 * `theme_name` -> `default` | `current theme folder name`
  * simplica
