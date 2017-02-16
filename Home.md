@@ -6,6 +6,7 @@ Welcome to the copona wiki!
 # [[Documentation (notes)]]
 # Dev Codex
 * Code formatting
+ * https://github.com/copona/copona/issues/58 
 * IDE settings
  * TODO: migrate to PSR-1
  * we use Netbeans 8.1 IDE with auto code formatting. Please, write an email to info@copona.org for a settings
