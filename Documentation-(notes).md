@@ -2,3 +2,9 @@
  * PHP version: targeting 5.6 until December 31, 2018 (http://php.net/supported-versions.php)
 * Get current `catalog` language:
  * `$this->session->data['language']` - returns catalog language code ("en", "fr")
+
+## $this->config->get( $var )
+
+* `theme_name` -> `default` | `current theme folder name`
+* `theme_uri` -> DIR_TEMPLATE . $this->config->get('theme_name')
+
