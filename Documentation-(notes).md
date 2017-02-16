@@ -6,5 +6,9 @@
 ## $this->config->get( $var )
 
 * `theme_name` -> `default` | `current theme folder name`
+ * simplice
+ * default
 * `theme_uri` -> `DIR_TEMPLATE . $this->config->get('theme_name')`
+ * /home/www/public_html/catalog/view/theme/default
+ * /home/www/public_html/catalog/view/theme/fortuna
 
