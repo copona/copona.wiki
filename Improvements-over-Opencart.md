@@ -5,6 +5,7 @@
 * When you "copy" a product, it will add ' (copy)' to the name of new product
 * autocomplete now has "keepDropdown" property - if it's set to true - dropdown will not disapear oin choose.
 * **Alert message in admin, if form has been changed and not saved.**
+* From admin interface, it would be useful to be able to view products that are in a category, as well as products that use a specific option. 
 
 # Images
 * few new image resize functions:
