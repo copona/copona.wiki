@@ -1,3 +1,8 @@
+> # Phinx migration must be used for any future upgrades!
+
+
+### Manual PHP checks for DB changes
+
 * SQL changes must be added to `install/opencart.sql` and should work for any fresh installation.
 * for installed system, during development, it's  easier to use some `upgrade script`.
 
