@@ -12,6 +12,12 @@
 * Tax with vat input for products
 * Content Meta Data table
 * Category Filtering in admin with autocomplete
+* Encryption/Security improvements:
+ * Remove mcrypt_create_iv from session ID generation https://github.com/copona/copona/commit/2ebb433878dd605d68d81503d47c1597d5cb4a3a 
+ * drop in replacement for OC's Encryption class https://github.com/copona/copona/commit/6648d124ea733da4afd0c99edda8398722f7f4b2 
+ * update installation (check for OpenSSL rather than Mcrypt https://github.com/copona/copona/commit/dcdf21ecfb30eb7ebb983b06d9345737ba30f1fc
+* Openbay removal https://github.com/copona/copona/commit/41de76cdcaa4d5bff5e5826196c00adb09ad24d1 
+
 
 
 # Images
