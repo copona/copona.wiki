@@ -1,5 +1,11 @@
 * Code formatting
  * https://github.com/copona/copona/issues/58 
+* Variable Naming
+ * Language string prefixes:
+`text_...` - means, some TEXT, the user will see. Key should be as unique as possible. In the future - reducing domains for core COpona to a single one.
+`label_...` - means, some LABEL, either for Input or Table Headings, etc.
+`help_...` - means, mostly for Admin but can be used also for Frontend - some "tooltip", or "help icon" - additional instructions.
+`placeholder_...` - specifically, text, which will appear as a placeholder. Keep in mind - this text IS NOT visible, if the field has been filled in. So please, use additional `help_...` tooltips wherever it's needed.
 * IDE settings
  * TODO: migrate to PSR-1
  * we use Netbeans 8.1 IDE with auto code formatting. Please, write an email to info@copona.org for a settings
