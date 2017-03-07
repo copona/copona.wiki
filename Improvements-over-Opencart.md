@@ -18,6 +18,7 @@
  * update installation (check for OpenSSL rather than Mcrypt https://github.com/copona/copona/commit/dcdf21ecfb30eb7ebb983b06d9345737ba30f1fc
 * Openbay removal https://github.com/copona/copona/commit/41de76cdcaa4d5bff5e5826196c00adb09ad24d1 
 * Theme specific settings, functions etc by `functions.php` file in theme dir.
+* Module "Featured Catgories"
 
 
 # Images
