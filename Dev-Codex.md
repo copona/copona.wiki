@@ -2,6 +2,7 @@
  * https://github.com/copona/copona/issues/58 
 * Variable Naming
  * Language string prefixes:
+
 `text_...` - means, some TEXT, the user will see. Key should be as unique as possible. In the future - reducing domains for core COpona to a single one.
 `label_...` - means, some LABEL, either for Input or Table Headings, etc.
 `help_...` - means, mostly for Admin but can be used also for Frontend - some "tooltip", or "help icon" - additional instructions.
