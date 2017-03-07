@@ -4,7 +4,7 @@ Welcome to the copona wiki!
 # [[Security fixes]]
 # [[New Opencart (brainstorm)]]
 # [[Documentation (notes)]]
-# Dev Codex
+# [[Dev Codex]]
 
 # [[SQL changes during development (dirty hack)]]
 
