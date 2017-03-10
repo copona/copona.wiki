@@ -9,6 +9,10 @@ To use migration you need to run it by command line.
 ```
 php vendor/bin/phinx create MyNewMigration
 ```
+On Windows: 
+```
+vendor\bin\phinx.bat create MyNewMigration
+```
 
 All migration files are created within the `/migrations` folder
 
@@ -45,6 +49,12 @@ class MyNewMigration extends AbstractMigration
 
 ```
 php vendor/bin/phinx migrate
+```
+
+on Windows:
+
+```
+vendor\bin\phinx.bat migrate
 ```
 
 Example result:
