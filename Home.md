@@ -23,7 +23,7 @@ Welcome to the copona wiki!
 * Security
  * [[.htaccess file]]
  * [[Session timeout, settings, gc_maxlifetime]]
-
+* [[Theme directory functions]]
 # Debugging
  * Add `define('DEBUG', true)` in config.php, or limit it for IP.
  * then use of `pr()` and `prd()` functions.
