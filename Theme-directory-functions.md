@@ -6,7 +6,7 @@ If This file exists, then it's loaded right after all `$this->config` values are
 
 At the moment, file is really simple:
 
-```
+```php
 $my_theme_settings = array(
     'my_config_key'            => 'my_config_value',
     'KEY2'            => ['a', 'x'],
@@ -26,7 +26,7 @@ foreach ($my_theme_settings as $key => $val) {
 
 To hide pagination "next" and "prev" arrows, set these settings to `true`:
 
-```
+```php
     'theme_default_pagination_next'            => true
     'theme_default_pagination_prev'            => true,
 ```
