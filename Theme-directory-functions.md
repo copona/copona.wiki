@@ -25,11 +25,9 @@ foreach ($my_theme_settings as $key => $val) {
 ## Pagination
 
 To hide pagination "next" and "prev" arrows, set these settings to `true`:
-
-Default: `false` Pagination links "next" and "prev" will be generated in Pagination class.
-
-Values: `true` - Pagination links "next" and "prev" will not be generated. Only Last, First.
-~~~php
-    'theme_default_pagination_next_hide'            => true
-    'theme_default_pagination_prev_hide'            => true,
 ~~~
+    'theme_default_pagination_next_hide'            => true
+    'theme_default_pagination_prev_hide'            => true
+~~~
+ * Default: `false` Pagination links "next" and "prev" will be generated in Pagination class.
+ * Values: `true` - Pagination links "next" and "prev" will not be generated. Only Last, First.
