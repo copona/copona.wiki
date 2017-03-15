@@ -1,21 +1,33 @@
-We can set some config settings without overwriting Copona controller whith functions.php file, located in theme directory.
+We can set some Theme config settings with `<ThemeDir>/functions.php` file.
+Thus - without overwriting Copona controller.
+
+If This file exists, then it's loaded right after all `$this->config` values are loaded. So, if we want to override something, we can do it directly in this functions.php file.
+
+
+At the moment, file is really simple:
 
 ```
 $my_theme_settings = array(
     'my_config_key'            => 'my_config_value',
+    'KEY2'            => ['a', 'x'],
+    ...
+
 );
 
+// All values now ar loaded into config:
 foreach ($my_theme_settings as $key => $val) {
     $this->config->set($key, $val);
 }
 ```
 
+# Used config variables from this file
 
-## pagination
-1. We can show or hide paggination "next" and "prev" arrows:
+## Pagination
+
+To hide pagination "next" and "prev" arrows, set these settings to `true`:
 
 ```
     'theme_default_pagination_next'            => true
     'theme_default_pagination_prev'            => true,
 ```
-Default values are `false`
+Default values are `false`.
