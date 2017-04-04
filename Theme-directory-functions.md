@@ -33,3 +33,11 @@ To hide pagination "next" and "prev" arrows, set these settings to `true`:
 ~~~
  * Default: `false` Pagination links "next" and "prev" will be generated in Pagination class.
  * Values: `true` - Pagination links "next" and "prev" will not be generated. Only Last, First.
+
+### Image resize methods for products in Category and Opened product (Product info)
+~~~
+    'theme_default_product_category_list_resize'  => 'cropsize',
+    'theme_default_product_info_thumb_resize'     => 'cropsize',
+    'theme_default_product_info_image_mid_resize' => 'resize',
+~~~
+
