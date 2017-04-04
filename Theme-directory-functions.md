@@ -22,8 +22,6 @@ foreach ($my_theme_settings as $key => $val) {
 
 # Used config variables from this file
 
-## Pagination
-
 ### Hide Next, Prev links in Pagination.
 
 To hide pagination "next" and "prev" arrows, set these settings to `true`:
