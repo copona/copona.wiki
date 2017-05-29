@@ -12,3 +12,8 @@
  * /home/www/public_html/catalog/view/theme/default
  * /home/www/public_html/catalog/view/theme/fortuna
 
+## $this->document->addScriptVersioned()
+## $this->document->addStyleVersioned()
+
+here: https://github.com/copona/copona/commit/2781e15b7f5446bfa1e7a3add4047db81eab1cbe from https://github.com/opencart/opencart/pull/5455
+
