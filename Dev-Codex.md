@@ -1,6 +1,6 @@
 * Code formatting
  * PSR-2 modifications:
-  * array key => value pair align
+   * array key => value pair align
  * https://github.com/copona/copona/issues/58 
 * Variable Naming
  * Language string prefixes:
