@@ -1,6 +1,7 @@
 * Code formatting
  * PSR-2 modifications:
    * array key => value pair align
+   * space around concatenation (.) like ```"Cop" . "ona"```
  * https://github.com/copona/copona/issues/58 
 * Variable Naming
  * Language string prefixes:
