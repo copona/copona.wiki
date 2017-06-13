@@ -21,6 +21,8 @@
 * Openbay removal https://github.com/copona/copona/commit/41de76cdcaa4d5bff5e5826196c00adb09ad24d1 
 * Theme specific settings, functions etc by `functions.php` file in theme dir.
 * Module "Featured Catgories"
+
+### 2017-Q2
 * Developer friendly:
  * Whoops
  * Hooks
