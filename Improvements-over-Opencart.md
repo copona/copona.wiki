@@ -30,6 +30,8 @@
  * `/extensions` folder for Module separation. Feeds and Shipping extensions integrated. Controllers working
  * Title on Slideshow Banners. Multilingual.
 
+### 2017-Q3 (current)
+
 
 
 # Images
