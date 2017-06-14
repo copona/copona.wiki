@@ -37,6 +37,7 @@
  * Title on Slideshow Banners. Multilingual.
 
 ### 2017-Q3 (current)
+* Docker support (fixed)
 
 
 
