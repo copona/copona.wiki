@@ -20,3 +20,12 @@
 
 * Gitignore
  * to ignore file or folder for now, just add "-gitignore" as part of file or folder name
+
+
+## Coding Style recomendations
+
+* A class should have less than nine functions.
+* A class should have less than nine variables.
+* A function line length should be less than five lines.(Except brackets) 
+* A function shouldn't take argument more than three. (one: good, two: normal, three: think to encapsulate arguments. 
+* A function shouldn't return result more than one type.
