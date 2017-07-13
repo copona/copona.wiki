@@ -35,4 +35,5 @@
 ~~~
 
 * Comments should be as far as low. If you need to write comment, probably your code is not enough meaningful.
-Code never lies, comments sometimes do. (Ron Jeffries)
+> 
+_Code never lies, comments sometimes do. (Ron Jeffries)_
