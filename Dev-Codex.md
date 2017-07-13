@@ -30,7 +30,6 @@
 * A function shouldn't take argument more than three. (one: good, two: normal, three: think to encapsulate arguments. 
 * A function shouldn't return result more than one type.
 * Do not use Short tags! Except, short tag for echo (as it is available always from php 5.4). Use like this:
-
 ~~~php
 <?= $text_string ?>
 ~~~
