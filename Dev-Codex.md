@@ -34,4 +34,4 @@
 <?= $text_string ?>
 ~~~
 
-* Write meaningful comments. Mostly - no _how_  it works, but _why_ it works.
+* Write meaningful comments. Mostly - not _how_  it works, but _why_ it works.
