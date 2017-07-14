@@ -34,6 +34,4 @@
 <?= $text_string ?>
 ~~~
 
-* Comments should be as far as low. If you need to write comment, probably your code is not enough meaningful.
-> 
-_Code never lies, comments sometimes do. (Ron Jeffries)_
+* Write meaningful comments. Mostly - no _how_  it works, but _why_ it works.
