@@ -1,4 +1,6 @@
 Available hooks
 
-* `/catalog/controller/product/search.php`
+* `catalog/controller/product/search.php`
   - `$this->hook->getHook('controller/search/product', $data);`
+* `catalog/controller/checkout/confirm.php`
+  - `$this->hook->getHook('checkout/confirm/index/after', $data);`
