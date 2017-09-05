@@ -1,0 +1,1 @@
+[[Featured products loading by ajax api]]
