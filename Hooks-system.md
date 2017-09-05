@@ -8,3 +8,5 @@ Available hooks
   - `$this->hook->getHook('checkout/confirm/index/after', $data);`
 * `catalog/controller/common/home.php`
   - `$this->hook->getHook('controller/home/after', $data);`
+* `system/library/cart/cart.php
+  - `$this->hook->getHook('system/library/cart/cart/getProducts/beforeafter', $product_data);`
