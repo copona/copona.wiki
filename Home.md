@@ -6,7 +6,7 @@ Welcome to the copona wiki!
 # [[Documentation (notes)]]
 # [[Dev Codex]]
 # [[Hooks system]]
-* [[Extension]]
+# [[Extension]]
 
 # [[SQL changes during development (dirty hack)]]
 
