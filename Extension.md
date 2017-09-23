@@ -1,0 +1,58 @@
+# Extension
+
+## Instalação
+Para instalar extensões copona você pode utilizar das 3 formas:
+
+* Via composer utilizando packagist ou com o seu próprio gerenciador de pacote privado.
+* Via composer colocando o repositório manualmente:
+```json
+"repositories": [
+    {
+      "type": "vcs",
+      "url": "https://github.com/copona/google-sitemap-multilanguage.git"
+    }
+]
+```
+* Manualmente, mova sua extensão para a pasta `extensions/` seguindo o padrão de estrutura `extensions/Vendor/Name`
+
+## Extension Class
+
+Toda extensão Copona é obrigatório conter a classe `Extension` dentro dela, e a classe precisa extender `ExtensionBase`.
+
+A classe Extension é utilizada para gerenciar toda a integração entre sua extensão e o Copona, tal como registro de menu no painel, disparo de eventos, registro de cron, e outras mudanças no core.
+
+#### API
+
+##### Attributes
+
+`$this->registry` instance of `\Registry`
+`$this->extensionItem` instance of `Copona\System\Library\Extension\ExtensionItem`
+
+##### Methods
+
+**onInit()**
+
+É executado depois do carregamento do framework antes do load de controllers views e model.
+
+**isEnable()**
+
+Verifica se a extensão esta habilitada na configuração ou não.
+
+**details()**
+
+Precisa retornar em array as informações da extensão:
+```php
+return [
+    'name'        => 'Google Sitemap Multilanguage',
+    'description' => ''
+    ...
+];
+```
+
+**getDetail(key)**
+
+Pega detalhes da extensão definida no método `details()` passando a chave do detalhe.
+
+**getName()**
+
+Pega o nome da extensão que foi definido no `details()` caso não foi definido ou vazio, pega o nome da extensão pelo path.
