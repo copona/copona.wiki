@@ -15,11 +15,21 @@ Para instalar extensões copona você pode utilizar das 3 formas:
 ```
 * Manualmente, mova sua extensão para a pasta `extensions/` seguindo o padrão de estrutura `extensions/Vendor/Name`
 
+## Estructure
+
+...
+
 ## Extension Class
 
 Toda extensão Copona é obrigatório conter a classe `Extension` dentro dela, e a classe precisa extender `ExtensionBase`.
 
 A classe Extension é utilizada para gerenciar toda a integração entre sua extensão e o Copona, tal como registro de menu no painel, disparo de eventos, registro de cron, e outras mudanças no core.
+
+#### Exemplo de uma classe Extension
+
+```php
+...
+```
 
 #### API
 
