@@ -19,9 +19,9 @@ Para instalar extensões copona você pode utilizar das 3 formas:
 
 ```
 extensions/
-    |-- Copona/ -- Nome do dono (apenas CamelCase)
+    |-- Copona/ -- Nome do dono ou fornecedor (apenas CamelCase)
          |-- NewSliderShow/ -- Nome da extensão (apenas CamelCase)
-         |-- AdvencedFilters
+         |-- AdvencedFilters -- Outras extensões do mesmo fornecedor
          |-- Paypal/
                |-- catalog/ -- Segue a mesma estrutura do catalog da raiz (controller, model, etc)
                |-- admin/ -- Segue a mesma estrutura do admin da raiz (controller, model, view, etc)
