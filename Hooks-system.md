@@ -14,5 +14,7 @@ Available hooks
   - `$this->hook->getHook('api/ajax/product', $data);`
 * `admin/controller/catalog/product.php`
   - `$this->hook->getHook('product/getCustomFields/after', $data);`
-* `system/library/cart/cart.php
+* `system/library/cart/cart.php`
   - `$this->hook->getHook('system/library/cart/cart/getProducts/beforeafter', $product_data);`
+* `catalog/controller/common/footer.php`
+ - `$this->hook->getHook('footer/index/after', $data);`
