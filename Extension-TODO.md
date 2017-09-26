@@ -5,3 +5,6 @@
 * Permitir migrations dentro das extensões, sendo executadas junto com install e uninstall.
 * Permitir registrar campos settings no admin.
 * Registrar permissões.
+* Rotas `route.php`
+* configurações `config/`
+* carregar assets `assets/`
