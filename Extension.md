@@ -17,7 +17,22 @@ Para instalar extensões copona você pode utilizar das 3 formas:
 
 ## Estructure
 
-...
+```
+extensions/
+    |-- Copona/ -- Nome do dono (apenas CamelCase)
+         |-- NewSliderShow/ -- Nome da extensão (apenas CamelCase)
+         |-- AdvencedFilters
+         |-- Paypal/
+               |-- catalog/ -- Segue a mesma estrutura do catalog da raiz (controller, model, etc)
+               |-- admin/ -- Segue a mesma estrutura do admin da raiz (controller, model, view, etc)
+               |-- theme/ -- Mesma estrutura dentro do tema, pulando a pasta com o nome do tema (opcional)
+               |-- assets/ -- assets que podem ser carregados via extensão sem a necessidade de colocar no projeto ou no tema (em breve)
+               |-- migrations/ -- migration do database (opcional)
+               |-- config/ configurações da extensão, segue a mesma estrutura e carregamento das configurações da plataforma (em breve)
+               |-- route.php (em breve)
+               |-- Extension.php (obrigatório)
+               |-- ...
+```
 
 ## Extension Class
 
