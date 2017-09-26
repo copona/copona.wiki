@@ -57,11 +57,11 @@ A classe Extension é utilizada para gerenciar toda a integração entre sua ext
 
 **update()** (Implementação Futura)
 
-O método `update()` é executado sempre, ele é chamado automaticamente após a execução do comando `php copona extension:update-all`, este comando é chamado pelo composer após `install` ou `update` e executado após o login do usuário ao admin.
+O método `update()` é executado sempre, ele é chamado automaticamente após a execução do comando `php copona extension:update-all`, este comando é chamado pelo composer após `install` ou `update` e executado após o login do usuário ao admin. Por padrão ele executa o migrate da extensão.
 
 **uninstall()** (Implementação Futura)
 
-Este método é chamado antes da remoção manual via comando `php copona extension:uninstall \\Vendor\\Name` ou via Admin.
+Este método é chamado antes da remoção manual via comando `php copona extension:uninstall \\Vendor\\Name` ou via Admin. Por padrão ele executa o rollback do migrate da extensão.
 
 **onInit()**
 
