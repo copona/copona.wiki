@@ -28,8 +28,14 @@ Welcome to the copona wiki!
 * [[Theme directory functions]]
 * [[Content meta]]
 # Debugging
- * Add `define('DEBUG', true)` in config.php, or limit it for IP.
+ * Add debug config values:
+~~~
+DEBUG_SQL=false <<-- logs for MySQL selects in storage/private/logs/ directory.
+DEBUG_MODE=false <<-- true - will set Whoops and debug functions output
+DEBUG_ALLOW_IP=[1.2.3.4,2001:cdba:0000:0000:0000:0000:3257:9652] <<-- override DEBUG_MODE for `pr()` and `prd()`
+~~~
  * then use of `pr()` and `prd()` functions.
+ * watch for webserver logs and `storage/private/logs/`
 
 # API
  * [[admin autocomplete]]
