@@ -7,9 +7,9 @@ Available hooks
 * `catalog/controller/checkout/confirm.php`
   - `$this->hook->getHook('checkout/confirm/index/after', $data);`
 *  `catalog/controller/checkout/cart.php`
-  - `$this->hook->getHook('checkout/cart/add/beforeadd', $hook_data);`
-  - `$this->hook->getHook('checkout/cart/index/afterProducts', $data['products']);`
-  - `$this->hook->getHook('checkout/cart/index/afteradd', $data);`
+    - `$this->hook->getHook('checkout/cart/add/beforeadd', $hook_data);`
+    - `$this->hook->getHook('checkout/cart/index/afterProducts', $data['products']);`
+    - `$this->hook->getHook('checkout/cart/index/afteradd', $data);`
 * `catalog/controller/common/home.php`
   - `$this->hook->getHook('controller/home/after', $data);`
 * `catalog/controller/product/product.php`
