@@ -1,3 +1,5 @@
+* Testing
+ * Project to consider: https://github.com/beyondit/opencart-test-suite 
 * Code formatting
  * PSR-2 modifications:
    * array key => value pair align
