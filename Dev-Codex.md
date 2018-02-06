@@ -24,7 +24,7 @@
  * to ignore file or folder for now, just add "-gitignore" as part of file or folder name
 
 
-## Coding Style recomendations
+# Coding Style recomendations
 
 * A class should have less than nine functions.
 * A class should have less than nine variables.
@@ -35,5 +35,13 @@
 ~~~php
 <?= $text_string ?>
 ~~~
+
+## WIP: phpfmt configuration for Microsoft Visual Code
+
+~~~
+"phpfmt.enable_auto_align" : true, // Auto align
+
+~~~
+
 
 * Write meaningful comments. Mostly - not _how_  it works, but _why_ it works.
