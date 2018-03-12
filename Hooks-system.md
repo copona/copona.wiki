@@ -26,3 +26,8 @@ Available hooks
   - `$this->hook->getHook('category/index/after', $data);`
 * `catalog/controller/common/header.php`
   - `$this->hook->getHook('header/index/after', $data);`
+
+## System
+
+* `cystem/library/cart/customer.php`
+  - `$this->hook->getHook('system/library/cart/customer/login/success/after');`
