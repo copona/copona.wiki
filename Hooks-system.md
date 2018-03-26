@@ -3,6 +3,8 @@ Available hooks
 * `catalog/controller/product/search.php`
   - `$this->hook->getHook('controller/search/product', $data);`
 * `catalog/controller/checkout/checkout.php`
+  - `$this->hook->getHook('checkout/checkout/index/before');`
+  - `$this->hook->getHook('checkout/checkout/guest/before');`
   - `$this->hook->getHook('checkout/guest/after', $data);`
 * `catalog/controller/checkout/confirm.php`
   - `$this->hook->getHook('checkout/confirm/index/after', $data);`
