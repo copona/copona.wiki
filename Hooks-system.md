@@ -29,6 +29,10 @@ Available hooks
 * `catalog/controller/common/header.php`
   - `$this->hook->getHook('header/index/after', $data);`
 
+## Admin
+* `admin/controller/common/column_left.php`
+  - `$this->hook->getHook('admin/common/column_left/index/menu_catalog/after', $custom_tab);`
+
 ## System
 
 * `cystem/library/cart/customer.php`
