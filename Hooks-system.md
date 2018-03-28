@@ -1,5 +1,6 @@
 Available hooks
 
+## Catalog
 * `catalog/controller/product/search.php`
   - `$this->hook->getHook('controller/search/product', $data);`
 * `catalog/controller/checkout/checkout.php`
