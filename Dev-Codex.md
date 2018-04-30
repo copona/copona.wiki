@@ -1,3 +1,5 @@
+* Debugging
+  * use `pr()`, `prd()` and `ddd()` functions
 * Testing
  * Project to consider: https://github.com/beyondit/opencart-test-suite 
 * Code formatting
