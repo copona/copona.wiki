@@ -89,3 +89,14 @@ Pega detalhes da extensão definida no método `details()` passando a chave do d
 **getName()**
 
 Pega o nome da extensão que foi definido no `details()` caso não foi definido ou vazio, pega o nome da extensão pelo path.
+
+## Extensions configuration
+
+Goes into `Extension.php` file, method called for `catalog`:
+
+```php
+public function initCatalog()
+    {
+        pr('here goes all the configuration for the extensions!');
+    }
+```
