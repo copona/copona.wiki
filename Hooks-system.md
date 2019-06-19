@@ -27,6 +27,9 @@ Available hooks
   - `$this->hook->getHook('footer/index/after', $data);`
 * `catalog/controller/product/category.php`
   - `$this->hook->getHook('category/index/after', $data);`
+  - `$this->hook->getHook('pagination', $pagination);`
+* `catalog/controller/product/search.php`
+  - `$this->hook->getHook('pagination', $pagination);`
 * `catalog/controller/common/header.php`
   - `$this->hook->getHook('header/index/after', $data);`
 
