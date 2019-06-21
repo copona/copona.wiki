@@ -1,3 +1,14 @@
+* Denotation wiki, documentation 
+
+Command line (and others) arguments [StackOverflow](https://stackoverflow.com/a/36787811/1720476):
+~~~
+    square brackets [optional option]
+    angle brackets <required argument>
+    curly braces {default values}
+    parenthesis (miscellaneous info)  
+~~~
+
+
 * Debugging
   * use `pr()`, `prd()` and `ddd()` functions
 * Testing
