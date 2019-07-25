@@ -1,7 +1,15 @@
 Using hooks (currently available for "catalog" and "design" tabs), add Extension or any link to admin menu dinamically by adding this to your `Extension.php` file:
 
 ~~~php
-public function addToAdminMenu(&$data): void {
+    // this is function, from every Extension, executed for Admin application
+    public function initAdmin() {
+
+        $location = 'admin/menu/design';
+
+        $this->hook->setHook($location, [$this, 'addToAdminMenu']);
+    }
+
+    public function addToAdminMenu(&$data): void {
 
         $id = 'elfindermanager';
         $route = 'common/elfinder';
