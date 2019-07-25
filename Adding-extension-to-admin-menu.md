@@ -6,7 +6,7 @@ Using hooks (currently available for "catalog" and "design" tabs), add Extension
 
         $location = 'admin/menu/design';
 
-        $this->hook->setHook($location, [$this, 'addToAdminMenu']);
+        $this->registry->get('hook')->setHook($location, [$this, 'addToAdminMenu']);
     }
 
     public function addToAdminMenu(&$data): void {
