@@ -35,6 +35,8 @@ Available hooks
 
 ## Admin
 * `admin/controller/common/column_left.php`
+  - `$this->hook->getHook('admin/menu/catalog', $catalog);`
+  - `$this->hook->getHook('admin/menu/design', $design);`
   - `$this->hook->getHook('admin/common/column_left/index/menu_catalog/after', $custom_tab);`
 
 ## System
