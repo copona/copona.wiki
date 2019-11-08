@@ -47,4 +47,5 @@
  * onesize 
  * downsize
  * propsize
+* Watermark management
 
