@@ -3,6 +3,15 @@
 * Get current `catalog` language:
  * `$this->session->data['language']` - returns catalog language code ("en", "fr")
 
+## Custom dynamic CSS from extensions or controllers
+
+This is not implemented, but You can use some Config variable to set custom css anywhere on site. 
+Then implement output of this setting value into header or anywhere on in template:
+
+```
+    $custom_css = " /* extensions/cartBonusProduct */ ";
+    $this->config->set('custom_css', $this->config->get('custom_css') . $custom_css);
+```
 ## $this->config->get( _string_ $var  )
 
 * `theme_name` -> `default` | `current theme folder name`
